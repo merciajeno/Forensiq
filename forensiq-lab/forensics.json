@@ -1,0 +1,252 @@
+
+[
+  {
+    "event_id": 1000,
+    "timestamp": "2026-05-19T01:30:00Z",
+    "host": "monitoring-node-01",
+    "user": "system",
+    "action": "health_check",
+    "status": "ok",
+    "ip": "127.0.0.1"
+  },
+
+  {
+    "event_id": 1001,
+    "timestamp": "2026-05-19T01:35:00Z",
+    "host": "mail-server-01",
+    "user": "alice",
+    "action": "email_login",
+    "status": "success",
+    "ip": "10.0.2.15",
+    "country": "IN"
+  },
+
+  {
+    "event_id": 1002,
+    "timestamp": "2026-05-19T01:40:00Z",
+    "host": "backup-node-01",
+    "user": "svc_backup",
+    "action": "scheduled_backup",
+    "status": "success",
+    "file": "nightly_archive.tar.gz"
+  },
+
+  {
+    "event_id": 1003,
+    "timestamp": "2026-05-19T01:55:10Z",
+    "host": "vpn-gateway-01",
+    "user": "jsmith",
+    "action": "login_failed",
+    "status": "failure",
+    "ip": "198.51.100.12",
+    "country": "RU",
+    "app": "vpn_gateway"
+  },
+
+  {
+    "event_id": 1004,
+    "timestamp": "2026-05-19T01:55:15Z",
+    "host": "vpn-gateway-01",
+    "user": "jsmith",
+    "action": "login_failed",
+    "status": "failure",
+    "ip": "198.51.100.12",
+    "country": "RU",
+    "app": "vpn_gateway"
+  },
+
+  {
+    "event_id": 1005,
+    "timestamp": "2026-05-19T01:55:20Z",
+    "host": "vpn-gateway-01",
+    "user": "jsmith",
+    "action": "login_failed",
+    "status": "failure",
+    "ip": "198.51.100.12",
+    "country": "RU",
+    "app": "vpn_gateway"
+  },
+
+  {
+    "event_id": 1006,
+    "timestamp": "2026-05-19T01:55:25Z",
+    "host": "vpn-gateway-01",
+    "user": "jsmith",
+    "action": "login_failed",
+    "status": "failure",
+    "ip": "198.51.100.12",
+    "country": "RU",
+    "app": "vpn_gateway"
+  },
+
+  {
+    "event_id": 1007,
+    "timestamp": "2026-05-19T01:55:30Z",
+    "host": "vpn-gateway-01",
+    "user": "jsmith",
+    "action": "login_failed",
+    "status": "failure",
+    "ip": "198.51.100.12",
+    "country": "RU",
+    "app": "vpn_gateway"
+  },
+
+  {
+    "event_id": 1008,
+    "timestamp": "2026-05-19T01:56:10Z",
+    "host": "vpn-gateway-01",
+    "user": "jsmith",
+    "action": "login_success",
+    "status": "success",
+    "ip": "198.51.100.12",
+    "country": "RU",
+    "app": "vpn_gateway"
+  },
+
+  {
+    "event_id": 1009,
+    "timestamp": "2026-05-19T01:58:00Z",
+    "host": "db-server-02",
+    "user": "jsmith",
+    "action": "privilege_escalation",
+    "old_role": "employee",
+    "new_role": "admin",
+    "status": "success"
+  },
+
+  {
+    "event_id": 1010,
+    "timestamp": "2026-05-19T02:01:00Z",
+    "host": "db-server-02",
+    "user": "jsmith",
+    "action": "file_access",
+    "file": "customer_financial_records.csv",
+    "classification": "confidential",
+    "status": "success"
+  },
+
+  {
+    "event_id": 1011,
+    "timestamp": "2026-05-19T02:03:00Z",
+    "host": "db-server-02",
+    "user": "jsmith",
+    "action": "file_download",
+    "file": "customer_db_backup.csv",
+    "bytes": 45000000,
+    "classification": "restricted",
+    "status": "success"
+  },
+
+  {
+    "event_id": 1012,
+    "timestamp": "2026-05-19T02:04:30Z",
+    "host": "proxy-node-01",
+    "user": "jsmith",
+    "action": "external_upload",
+    "destination": "dropbox.com",
+    "bytes": 42000000,
+    "status": "success"
+  },
+
+  {
+    "event_id": 1013,
+    "timestamp": "2026-05-19T02:06:00Z",
+    "host": "security-node-01",
+    "user": "jsmith",
+    "action": "audit_log_cleared",
+    "status": "success",
+    "ip": "198.51.100.12"
+  },
+
+  {
+    "event_id": 1014,
+    "timestamp": "2023-01-01T00:00:00Z",
+    "host": "security-node-01",
+    "user": "jsmith",
+    "action": "permissions_changed",
+    "role": "admin",
+    "status": "success",
+    "ip": "198.51.100.12"
+  },
+
+  {
+    "event_id": 1015,
+    "timestamp": "2026-05-19T02:07:00Z",
+    "host": "web-server-01",
+    "user": "svc_backup",
+    "action": "scheduled_task_created",
+    "task_name": "system_update_patch",
+    "status": "success"
+  },
+
+  {
+    "event_id": 1016,
+    "timestamp": "2026-05-19T02:09:00Z",
+    "host": "db-server-02",
+    "user": "jsmith",
+    "action": "service_stop",
+    "service": "splunk_forwarder",
+    "status": "success"
+  },
+
+  {
+    "event_id": 1017,
+    "timestamp": "2026-05-19T02:10:00Z",
+    "host": "workstation-44",
+    "user": "bob",
+    "action": "usb_inserted",
+    "device": "SanDisk Ultra USB",
+    "status": "success"
+  },
+
+  {
+    "event_id": 1018,
+    "timestamp": "2026-05-19T02:11:00Z",
+    "host": "finance-server-01",
+    "user": "admin_temp",
+    "action": "bulk_file_copy",
+    "destination": "usb_device",
+    "files_copied": 340,
+    "status": "success"
+  },
+
+  {
+    "event_id": 1019,
+    "timestamp": "2026-05-19T02:12:00Z",
+    "host": "mail-server-01",
+    "user": "alice",
+    "action": "email_sent",
+    "recipient": "finance-team@company.com",
+    "status": "success"
+  },
+
+  {
+    "event_id": 1020,
+    "timestamp": "2026-05-19T02:13:00Z",
+    "host": "db-server-02",
+    "user": "jsmith",
+    "action": "command_execution",
+    "command": "whoami && net user",
+    "status": "success"
+  },
+
+  {
+    "event_id": 1021,
+    "timestamp": "2026-05-19T02:14:00Z",
+    "host": "hr-server-01",
+    "user": "jsmith",
+    "action": "remote_login",
+    "source_host": "db-server-02",
+    "status": "success"
+  },
+
+  {
+    "event_id": 1022,
+    "timestamp": "2026-05-19T02:15:00Z",
+    "host": "monitoring-node-01",
+    "user": "system",
+    "action": "health_check",
+    "status": "ok"
+  }
+]
+
