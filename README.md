@@ -18,7 +18,7 @@ ForensIQ utilizes a 3-stage pipeline:
 
 1. **💪 The Muscle (Deterministic Detection):** We use a Python backend executing precise Splunk Processing Language (SPL) to catch high-value threats. This costs $0 in API quotas and guarantees 100% accuracy.
 2. **🧠 The Brain (Contextual AI):** When the Python logic catches an anomaly, it injects only the highly relevant JSON evidence into the **Google Gemini 2.5 API**. Gemini acts as the Tier 3 Analyst, mapping the evidence to the **MITRE ATT&CK** framework.
-3. **⚡ The Action (SOAR Remediation):** An interactive chat workspace allows investigators to generate custom Splunk queries in plain English and execute a 1-Click "Kill Switch" to isolate compromised hosts at the firewall level.
+
 
 ---
 
